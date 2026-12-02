@@ -38,20 +38,20 @@
     <maven.compiler.target>${java.version}</maven.compiler.target>
 
     <kotlin.version>2.4.21</kotlin.version>
-    <kotlinx.serialization.version>1.11.0</kotlinx.serialization.version>
-    <aws-sdk.version>2.56.0</aws-sdk.version>
+    <kotlinx.serialization.version>1.13.0</kotlinx.serialization.version>
+    <aws-sdk.version>2.59.3</aws-sdk.version>
     <liflig-logging.version>3.20260916.090939</liflig-logging.version>
 
     <!-- Testing -->
     <junit.version>6.1.3</junit.version>
-    <mockk.version>1.14.11</mockk.version>
-    <logback.version>1.6.5</logback.version>
+    <mockk.version>1.14.12</mockk.version>
+    <logback.version>1.6.7</logback.version>
 
     <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
-    <maven-surefire-plugin.version>3.6.0</maven-surefire-plugin.version>
-    <spotless-maven-plugin.version>3.10.4</spotless-maven-plugin.version>
+    <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+    <spotless-maven-plugin.version>3.11.0</spotless-maven-plugin.version>
     <ktfmt.version>0.58</ktfmt.version>
-    <flatten-maven-plugin.version>1.8.0</flatten-maven-plugin.version>
+    <flatten-maven-plugin.version>1.9.0</flatten-maven-plugin.version>
   </properties>
 
   <dependencyManagement>
